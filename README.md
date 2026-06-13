@@ -1,2 +1,6 @@
-# google-sheets-template-for-freelance-graphic-desig
-Agent autonome — Google Sheets Template for Freelance Graphic Designers | Cycle: cycle_0006 | automation
+# Google Sheets Template for Freelance Graphic Designers
+
+\n# Google Sheets Template for Freelance Graphic Designers\n\n# Columns:\n1. Demande ID (ID de la demande)\n2. Statut (Statut de la demande: 'En attente', 'En cours', 'Terminé')\n3. Délais (Délais estimés pour terminer la demande en jours)\n4. Coût (Coût total de la demande en euros)\n5. Feedback (Commentaires du client)\n\n# Formules:\n- B2 = 'En attente' (Initialisation du statut)\n- D2 = =SI(B2='En attente';'';C2) (Calcul des délais si le statut est 'En attente')\n- E2 = =SI(D2>0;=SI(D2<7;50*D2;100*D2);'') (Calcul du coût en fonction des délais)\n\n# Instructions d'utilisation:\n1. Ouvrir le fichier Google Sheets\n2. Remplir les informations de la demande dans les colonnes appropriées\n3. Les formules seront automatiquement calculées\n4. Le coût total pour chaque demande sera affiché dans la colonne 'Coût'\n5. Vous pouvez ajouter ou supprimer des demandes en fonction de vos besoins
+
+---
+Genere par agent autonome | Cycle: cycle_0006 | Categorie: automation
